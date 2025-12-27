@@ -1,0 +1,5 @@
+PyMuPDF
+sentence-transformers
+chromadb
+openai
+pillow
